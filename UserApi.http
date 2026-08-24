@@ -1,0 +1,33 @@
+### Get all users
+GET http://localhost:5240/users
+Authorization: Bearer super-secret-token-prod
+
+### Get user by ID
+GET http://localhost:5240/users/1
+Authorization: Bearer super-secret-token-prod
+
+### Create a new user
+POST http://localhost:5240/users
+Content-Type: application/json
+Authorization: Bearer super-secret-token-prod
+
+{
+  "firstName": "Crash",
+  "lastName": "Test",
+  "email": "crash.test@example.com"
+}
+
+### Update a user
+PUT http://localhost:5240/users/1
+Content-Type: application/json
+Authorization: Bearer super-secret-token-prod
+
+{
+  "firstName": "Alice",
+  "lastName": "Smith",
+  "email": "alice.smith@example.com"
+}
+
+### Delete a user
+DELETE http://localhost:5240/users/1
+Authorization: Bearer super-secret-token-prod
